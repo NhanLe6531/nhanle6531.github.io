@@ -4,118 +4,364 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-adsense-account" content="ca-pub-8127108819992526" />
-  <meta name="robots" content="index, follow" />
-  <meta name="description" content="Ứng dụng Chấm Công Làm Thêm Sinh Viên & Quản Lý Lương Part-time miễn phí. Tự động chuyển hướng tới trang ứng dụng chính thức." />
-  <link rel="canonical" href="https://nhanle6531.github.io/PhanMemChamCong/" />
-  <meta property="og:title" content="Chấm Công Làm Thêm Sinh Viên - Quản Lý Ca & Lương" />
-  <meta property="og:description" content="Ứng dụng chấm công đa ca linh hoạt, tính lương theo giờ, quản lý tạm ứng, phụ cấp và xuất phiếu lương CSV miễn phí." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="description" content="Chấm Công Sinh Viên Pro — Bộ công cụ chấm công đa ca linh hoạt, tính lương part-time theo giờ, quản lý nhân sự F&B và cẩm nang quyền lợi lao động cho sinh viên Việt Nam." />
+  <meta name="keywords" content="chấm công sinh viên, tính lương part-time, quản lý ca làm thêm, bảng chấm công theo giờ, cẩm nang làm thêm sinh viên" />
+  <link rel="canonical" href="https://nhanle6531.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="/PhanMemChamCong/assets/icon.svg" />
+  <meta property="og:title" content="Chấm Công Sinh Viên Pro — Quản Lý Ca Làm Thêm &amp; Tính Lương Part-Time" />
+  <meta property="og:description" content="Công cụ chấm công miễn phí cho sinh viên đi làm thêm: gộp ca linh hoạt, tự động tính lương theo giờ, xuất phiếu lương CSV và thư viện cẩm nang hữu ích." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://nhanle6531.github.io/PhanMemChamCong/" />
+  <meta property="og:url" content="https://nhanle6531.github.io/" />
   <meta property="og:image" content="https://nhanle6531.github.io/PhanMemChamCong/assets/og-cover.png" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://nhanle6531.github.io/PhanMemChamCong/assets/og-cover.png" />
-  <meta http-equiv="refresh" content="0; url=/PhanMemChamCong/" />
-  <title>Chấm Công Sinh Viên — Đang chuyển hướng...</title>
+  <title>Chấm Công Sinh Viên Pro — Công Cụ Chấm Công &amp; Cẩm Nang Làm Thêm</title>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8127108819992526" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Chấm Công Sinh Viên Pro",
+        "url": "https://nhanle6531.github.io/",
+        "logo": "https://nhanle6531.github.io/PhanMemChamCong/assets/icon.svg"
+      },
+      {
+        "@type": "WebSite",
+        "name": "Chấm Công Sinh Viên Pro",
+        "url": "https://nhanle6531.github.io/",
+        "inLanguage": "vi"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ứng dụng Chấm Công Sinh Viên Pro có mất phí không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hoàn toàn miễn phí 100%. Bạn có thể chấm công, gộp ca, tính lương theo giờ, xuất phiếu lương CSV và lưu dữ liệu ngay trên trình duyệt mà không cần đăng ký tài khoản."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi làm nhiều ca có số giờ khác nhau trong cùng một ngày thì chấm như thế nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Khi bấm vào một ngày trên lịch, bạn chỉ cần tích chọn nhiều ca cùng lúc (ví dụ Ca A 6 tiếng + Ca C 5 tiếng = 11 tiếng). Hệ thống sẽ tự động cộng dồn tổng giờ và nhân với đơn giá lương của bạn."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Dữ liệu chấm công của tôi được lưu ở đâu, có an toàn không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Toàn bộ dữ liệu chấm công, đơn giá lương và tạm ứng được lưu cục bộ trên thiết bị của bạn (localStorage). Chúng tôi không thu thập hay gửi dữ liệu cá nhân của bạn lên máy chủ bên thứ ba."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sinh viên làm thêm ngày Lễ, Tết được tính lương hệ số bao nhiêu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Theo Bộ luật Lao động Việt Nam, làm việc vào ngày nghỉ Lễ, Tết có hưởng lương được trả ít nhất 300% đơn giá giờ bình thường (tức gấp 3 lần). Ngày nghỉ hằng tuần là 200% và ngày thường tăng ca là 150%."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi có thể dùng ứng dụng trên điện thoại như app cài đặt sẵn không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Ứng dụng hỗ trợ chuẩn PWA, bạn chỉ cần mở bằng Chrome hoặc Safari và chọn Thêm vào màn hình chính (Add to Home Screen) để sử dụng nhanh kể cả khi mất mạng."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --blue: #2563eb;
+      --indigo: #4f46e5;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top left, #eff6ff, #f4f6fb 55%, #eef2ff);
-      color: #0f172a;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15.5px;
     }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 800; font-size: 16px; text-decoration: none; }
+    .brand:hover { text-decoration: none; }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800;
+    }
+    .nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .nav a { color: var(--muted); font-size: 13.5px; font-weight: 600; }
+    .nav a:hover { color: var(--text); text-decoration: none; }
+    .nav .nav-cta {
+      background: #0f172a; color: #fff; padding: 8px 14px; border-radius: 10px; font-size: 13px;
+    }
+    .nav .nav-cta:hover { background: #1e293b; color: #fff; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 28px 18px 56px; }
+    .hero {
+      background: linear-gradient(135deg, #eff6ff 0%, #ffffff 55%, #eef2ff 100%);
+      border: 1px solid var(--border); border-radius: 24px; padding: 36px 28px;
+      margin-bottom: 28px;
+    }
+    .hero-tag {
+      display: inline-block; padding: 5px 12px; border-radius: 999px;
+      background: #dbeafe; color: #1d4ed8; font-size: 12px; font-weight: 700; margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(24px, 3.6vw, 36px); line-height: 1.25; font-weight: 800; margin-bottom: 14px; }
+    .hero p { color: var(--muted); max-width: 720px; margin-bottom: 22px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 22px; border-radius: 14px;
+      background: linear-gradient(135deg, #2563eb, #4f46e5);
+      color: #fff; font-weight: 700; font-size: 14.5px;
+      box-shadow: 0 10px 20px -8px rgba(37, 99, 235, 0.5);
+    }
+    .btn-primary:hover { text-decoration: none; opacity: 0.95; }
+    .btn-secondary {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 14px;
+      background: #fff; border: 1px solid var(--border); color: var(--text); font-weight: 700; font-size: 14.5px;
+    }
+    .btn-secondary:hover { text-decoration: none; background: #f1f5f9; }
+    .section { margin-bottom: 34px; }
+    .section-title { font-size: 21px; font-weight: 800; margin-bottom: 8px; }
+    .section-sub { color: var(--muted); margin-bottom: 18px; font-size: 14.5px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
     .card {
-      max-width: 420px;
-      width: 100%;
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 24px;
-      padding: 28px 24px;
-      text-align: center;
-      box-shadow: 0 18px 40px -15px rgba(15, 23, 42, 0.12);
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 20px; display: flex; flex-direction: column; gap: 8px;
     }
-    .logo {
-      width: 56px;
-      height: 56px;
-      margin: 0 auto 14px;
-      border-radius: 16px;
-      background: linear-gradient(135deg, #2563eb, #4f46e5);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.4);
+    .card h3 { font-size: 16px; font-weight: 700; color: var(--text); }
+    .card p { font-size: 13.5px; color: var(--muted); flex: 1; }
+    .card a.more { font-size: 13px; font-weight: 700; margin-top: 4px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .step-num {
+      display: inline-flex; width: 28px; height: 28px; border-radius: 8px;
+      background: #eff6ff; color: #1d4ed8; font-weight: 800; font-size: 13px;
+      align-items: center; justify-content: center; margin-bottom: 6px;
     }
-    h1 { font-size: 18px; font-weight: 800; color: #0f172a; margin-bottom: 6px; }
-    p { font-size: 13px; color: #475569; line-height: 1.5; margin-bottom: 18px; }
-    .spinner {
-      width: 24px;
-      height: 24px;
-      margin: 0 auto 14px;
-      border: 3px solid #dbeafe;
-      border-top-color: #2563eb;
-      border-radius: 50%;
-      animation: spin 0.75s linear infinite;
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 16px 18px; margin-bottom: 10px;
     }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .btn {
-      display: inline-block;
-      width: 100%;
-      padding: 12px 18px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #2563eb, #4f46e5);
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 6px 16px -4px rgba(37, 99, 235, 0.45);
+    .faq-item h3 { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .faq-item p { font-size: 14px; color: var(--muted); }
+    .footer {
+      border-top: 1px solid var(--border); background: var(--surface);
+      padding: 24px 18px; font-size: 13px; color: var(--muted);
     }
-    .btn:hover { opacity: 0.94; }
-    .quick-links {
-      margin-top: 14px;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 12px;
+    .footer-inner {
+      max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 12px;
     }
-    .quick-links a { color: #2563eb; font-weight: 600; text-decoration: none; }
-    .quick-links a:hover { text-decoration: underline; }
-    noscript p { margin-top: 12px; color: #b45309; font-weight: 600; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    @media (max-width: 640px) {
+      .hide-sm { display: none; }
+      .hero { padding: 24px 18px; }
+    }
   </style>
-  <script>
-    (function () {
-      var target = "/PhanMemChamCong/" + (window.location.search || "") + (window.location.hash || "");
-      window.location.replace(target);
-    })();
-  </script>
 </head>
 <body>
-  <main class="card">
-    <div class="logo" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
-        <rect x="3" y="4" width="18" height="17" rx="4" fill="#ffffff"/>
-        <path d="M8 2v3M16 2v3" stroke="#bfdbfe" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M8.5 14.5l2.3 2.3 4.7-4.8" stroke="#10b981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <span class="brand-badge">CC</span>
+        <span>Chấm Công Sinh Viên Pro</span>
+      </a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="/PhanMemChamCong/" class="hide-sm">Ứng dụng</a>
+        <a href="/PhanMemChamCong/cam-nang.html">Cẩm nang</a>
+        <a href="/PhanMemChamCong/tinh-luong.html" class="hide-sm">Tính lương</a>
+        <a href="/PhanMemChamCong/gioi-thieu.html" class="hide-sm">Giới thiệu</a>
+        <a href="/PhanMemChamCong/" class="nav-cta">Mở App →</a>
+      </nav>
     </div>
-    <h1>Chấm Công Làm Thêm Sinh Viên</h1>
-    <p>Đang chuyển hướng tới ứng dụng quản lý ca làm việc và tính lương part-time...</p>
-    <div class="spinner" aria-hidden="true"></div>
-    <a class="btn" href="/PhanMemChamCong/">Mở ứng dụng ngay →</a>
-    <div class="quick-links">
-      <a href="/PhanMemChamCong/huong-dan-tinh-luong-part-time.html">Cách tính lương</a>
-      <a href="/PhanMemChamCong/mau-bang-cham-cong-sinh-vien.html">Mẫu bảng công</a>
-      <a href="/PhanMemChamCong/chinh-sach-bao-mat.html">Bảo mật</a>
-    </div>
-    <noscript>
-      <p>Trình duyệt đang tắt JavaScript. Vui lòng bấm nút "Mở ứng dụng ngay" ở trên.</p>
-    </noscript>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-tag">Miễn phí 100% • Dành riêng cho sinh viên làm thêm Việt Nam</span>
+      <h1>Quản Lý Ca Làm Thêm Linh Hoạt &amp; Tính Lương Part-Time Chuẩn Xác</h1>
+      <p>
+        <strong>Chấm Công Sinh Viên Pro</strong> là nền tảng web nhẹ và thư viện kiến thức lao động giúp sinh viên đi làm thêm tại quán cà phê, nhà hàng F&amp;B, cửa hàng tiện lợi dễ dàng ghi nhận nhiều ca làm trong ngày, tự động nhân đơn giá theo giờ, theo dõi tạm ứng và đối chiếu phiếu lương minh bạch vào cuối tháng.
+      </p>
+      <div class="hero-actions">
+        <a href="/PhanMemChamCong/" class="btn-primary">Mở Ứng Dụng Chấm Công Ngay →</a>
+        <a href="/PhanMemChamCong/cam-nang.html" class="btn-secondary">Đọc Cẩm Nang Làm Thêm</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Hệ thống 5 công cụ hỗ trợ sinh viên làm thêm</h2>
+      <p class="section-sub">Tất cả tính năng được tách thành từng trang chuyên biệt để thao tác nhanh trên điện thoại và máy tính.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>1. Lịch Chấm Công Đa Ca</h3>
+          <p>Chạm vào từng ngày trên lịch tháng để tích chọn một ca hoặc gộp nhiều ca có số giờ khác nhau (Ca A 6h, Ca B 6h, Ca C 5h), ghi chú phụ cấp và tiền ứng ngay tại chỗ.</p>
+          <a class="more" href="/PhanMemChamCong/">Mở lịch chấm công →</a>
+        </article>
+        <article class="card">
+          <h3>2. Quản Lý Nhân Viên</h3>
+          <p>Tạo hồ sơ cho bản thân hoặc quản lý đồng thời nhiều nhân sự part-time trong cửa hàng với đơn giá lương theo giờ và mức phụ cấp riêng biệt.</p>
+          <a class="more" href="/PhanMemChamCong/nhan-vien.html">Quản lý nhân sự →</a>
+        </article>
+        <article class="card">
+          <h3>3. Bảng Công Tháng &amp; CSV</h3>
+          <p>Xem toàn bộ lịch sử làm việc trong tháng dưới dạng bảng đối chiếu rõ ràng theo từng ngày, xuất file CSV mở bằng Excel hoặc Google Sheets để gửi quản lý.</p>
+          <a class="more" href="/PhanMemChamCong/bang-cong.html">Xem bảng công →</a>
+        </article>
+        <article class="card">
+          <h3>4. Phiếu Lương Tự Động</h3>
+          <p>Tự động tính tổng giờ làm, tổng tiền công, cộng phụ cấp, trừ tạm ứng và tạo phiếu lương chi tiết để kiểm tra trước khi nhận chuyển khoản.</p>
+          <a class="more" href="/PhanMemChamCong/tinh-luong.html">Tính phiếu lương →</a>
+        </article>
+        <article class="card">
+          <h3>5. Thời Tiết &amp; Nhắc Ca Làm</h3>
+          <p>Kiểm tra dự báo mưa, nắng và nhiệt độ theo giờ tại khu vực của bạn trước khi ra khỏi nhà đi làm ca sáng hoặc ca tối.</p>
+          <a class="more" href="/PhanMemChamCong/thoi-tiet.html">Xem thời tiết đi làm →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Quy trình chấm công &amp; đối chiếu lương minh bạch trong 3 bước</h2>
+      <p class="section-sub">Áp dụng thói quen ghi công mỗi ngày giúp bạn tránh thất thoát 200.000₫ – 500.000₫ tiền lương mỗi tháng do quên ca tăng cường.</p>
+      <div class="steps">
+        <div class="card">
+          <span class="step-num">1</span>
+          <h3>Thiết lập mức lương &amp; danh sách ca</h3>
+          <p>Nhập tên công việc và đơn giá theo giờ thực tế (ví dụ 25.000₫/giờ cho nhân viên phục vụ hoặc 28.000₫/giờ cho pha chế). Bạn có thể tùy chỉnh độ dài từng ca phù hợp với cửa hàng của mình.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">2</span>
+          <h3>Chấm công ngay sau khi tan ca</h3>
+          <p>Mỗi ngày đi làm về, chỉ mất 5 giây để tích chọn ca đã làm trên lịch. Nếu hôm đó bạn tăng ca hoặc nhận thêm một ca phụ cho đồng nghiệp, hãy tích gộp cả hai ca để hệ thống cộng đúng tổng giờ.</p>
+        </div>
+        <div class="card">
+          <span class="step-num">3</span>
+          <h3>Đối chiếu &amp; xuất phiếu lương cuối tháng</h3>
+          <p>Đến kỳ chốt công, mở trang Tính lương để xem số tiền thực lĩnh sau khi đã cộng phụ cấp ăn trưa/gửi xe và trừ các khoản tạm ứng. Sao chép phiếu lương hoặc xuất file CSV để đối soát với quản lý.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Thư viện Cẩm nang Làm thêm cho Sinh viên</h2>
+      <p class="section-sub">Tổng hợp kiến thức thực tế về luật lao động part-time, kỹ năng tài chính cá nhân và kinh nghiệm đi làm thêm an toàn.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Cách Tính Lương Part-Time, OT &amp; Lễ Tết 2026</h3>
+          <p>Công thức tính lương theo giờ, hệ số tăng ca 150% – 300%, phụ cấp ca đêm và ví dụ bảng lương thực tế.</p>
+          <a class="more" href="/PhanMemChamCong/huong-dan-tinh-luong-part-time.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Mẫu Bảng Chấm Công Sinh Viên Chuẩn Excel</h3>
+          <p>Hướng dẫn lập bảng chấm công cá nhân dễ theo dõi, tránh nhầm lẫn khi làm gộp ca hoặc đổi ca cuối tuần.</p>
+          <a class="more" href="/PhanMemChamCong/mau-bang-cham-cong-sinh-vien.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Quyền Lợi Lao Động Sinh Viên Làm Thêm</h3>
+          <p>Những quy định quan trọng về giờ làm việc, nghỉ giữa ca, trả lương đúng hạn và xử lý khi bị giữ lương.</p>
+          <a class="more" href="/PhanMemChamCong/quyen-loi-lao-dong-sinh-vien.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Kinh Nghiệm Xin Việc Part-Time Tránh Lừa Đảo</h3>
+          <p>Nhận diện 6 dấu hiệu tuyển dụng lừa đảo thu phí đặt cọc và cách phỏng vấn xin việc F&amp;B hiệu quả.</p>
+          <a class="more" href="/PhanMemChamCong/kinh-nghiem-xin-viec-part-time-sinh-vien.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Quản Lý Chi Tiêu &amp; Tiết Kiệm Từ Lương Part-Time</h3>
+          <p>Áp dụng quy tắc 50/30/20 phù hợp với thu nhập 3 – 5 triệu đồng/tháng của sinh viên đi làm thêm.</p>
+          <a class="more" href="/PhanMemChamCong/quan-ly-chi-tieu-luong-lam-them-sinh-vien.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Cân Bằng Lịch Học Đại Học &amp; Ca Làm Thêm</h3>
+          <p>Cách sắp xếp thời khóa biểu, chọn khung ca thông minh và giữ vững điểm GPA trong mùa thi.</p>
+          <a class="more" href="/PhanMemChamCong/can-bang-hoc-tap-va-lam-them-dai-hoc.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Quy Định Thử Việc &amp; Thỏa Thuận Part-Time</h3>
+          <p>Thời gian thử việc tối đa, mức lương thử việc hợp pháp và những điều khoản cần đọc kỹ trước khi ký.</p>
+          <a class="more" href="/PhanMemChamCong/quy-dinh-thu-viec-va-hop-dong-part-time.html">Đọc bài viết →</a>
+        </article>
+        <article class="card">
+          <h3>Mẫu Đơn &amp; Tin Nhắn Xin Đổi Ca, Nghỉ Phép</h3>
+          <p>Các mẫu tin nhắn lịch sự, chuyên nghiệp gửi quản lý khi trùng lịch thi, ốm đột xuất hoặc cần đổi ca gấp.</p>
+          <a class="more" href="/PhanMemChamCong/mau-don-xin-doi-ca-nghi-phep-part-time.html">Đọc bài viết →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Câu hỏi thường gặp (FAQ)</h2>
+      <div class="faq-item">
+        <h3>1. Ứng dụng Chấm Công Sinh Viên Pro có mất phí không?</h3>
+        <p>Hoàn toàn miễn phí 100%. Bạn có thể chấm công, gộp ca, tính lương theo giờ và xuất file CSV mà không cần tạo tài khoản hay trả phí nâng cấp.</p>
+      </div>
+      <div class="faq-item">
+        <h3>2. Làm nhiều ca có số giờ khác nhau trong ngày thì tính thế nào?</h3>
+        <p>Khi chọn ngày trên lịch, bạn tích chọn tất cả các ca đã làm trong ngày đó (ví dụ Ca A 6h + Ca C 5h = 11h). Hệ thống sẽ tự động cộng tổng số giờ và nhân với mức lương theo giờ của bạn.</p>
+      </div>
+      <div class="faq-item">
+        <h3>3. Dữ liệu chấm công được lưu ở đâu?</h3>
+        <p>Toàn bộ dữ liệu được lưu trực tiếp trong bộ nhớ trình duyệt (<code>localStorage</code>) trên thiết bị của bạn, đảm bảo quyền riêng tư và truy cập nhanh kể cả khi không có mạng.</p>
+      </div>
+      <div class="faq-item">
+        <h3>4. Làm sao để không bị mất dữ liệu khi đổi điện thoại?</h3>
+        <p>Trong ứng dụng có sẵn tính năng sao lưu dữ liệu ra tệp JSON và xuất bảng công ra tệp CSV. Bạn có thể lưu bản sao lưu về máy hoặc Google Drive để khôi phục bất kỳ lúc nào.</p>
+      </div>
+      <div class="faq-item">
+        <h3>5. Tôi có thể dùng công cụ này cho nhóm nhân viên quán cà phê nhỏ không?</h3>
+        <p>Có. Bạn chỉ cần chuyển sang chế độ <strong>Quản lý</strong> ở thanh trên cùng của ứng dụng để thêm nhiều nhân viên, chấm công theo từng người và xuất phiếu lương cho cả cửa hàng.</p>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>© 2026 Chấm Công Sinh Viên Pro — Giải pháp chấm công &amp; cẩm nang làm thêm cho sinh viên Việt Nam.</span>
+      <div class="footer-links">
+        <a href="/PhanMemChamCong/">Ứng dụng</a>
+        <a href="/PhanMemChamCong/cam-nang.html">Cẩm nang</a>
+        <a href="/PhanMemChamCong/gioi-thieu.html">Giới thiệu &amp; Liên hệ</a>
+        <a href="/PhanMemChamCong/chinh-sach-bao-mat.html">Chính sách bảo mật</a>
+        <a href="/PhanMemChamCong/dieu-khoan-su-dung.html">Điều khoản sử dụng</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
